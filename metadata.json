@@ -1,0 +1,6 @@
+{
+  "name": "PR Social",
+  "description": "PR Social Bot manager with automated social workflow rules, post queue, and an interactive Surfing page for live web browsing and trend discovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

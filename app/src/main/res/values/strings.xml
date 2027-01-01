@@ -1,0 +1,96 @@
+<resources>
+    <string name="app_name">PR Social</string>
+    <string name="app_tagline">Automated PR Hub &amp; Live Surfing</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_surfing">Surfing</string>
+    <string name="nav_posts">Posts</string>
+    <string name="nav_bots">Bots</string>
+
+    <!-- Home Screen -->
+    <string name="home_title">PR Social</string>
+    <string name="home_subtitle">Command Desk</string>
+    <string name="home_status_active">Bot Engine Active</string>
+    <string name="home_status_paused">Bot Engine Paused</string>
+    <string name="home_local_mode_badge">Local Workspace</string>
+    <string name="home_stat_scheduled">Queued</string>
+    <string name="home_stat_published">Published</string>
+    <string name="home_stat_rules">Active Rules</string>
+    <string name="home_stat_saved">Saved Waves</string>
+    <string name="home_quick_actions">Quick Actions</string>
+    <string name="home_action_new_post">New Post</string>
+    <string name="home_action_open_surfing">Open Surfing</string>
+    <string name="home_action_manage_bots">Bot Rules</string>
+    <string name="home_recent_activity">Automation Feed</string>
+    <string name="home_run_cycle">Run Check</string>
+    <string name="home_empty_activity">No activity matches this filter yet.</string>
+    <string name="home_cycle_completed">Bot check logged locally across active rules.</string>
+
+    <!-- Surfing Screen -->
+    <string name="surfing_title">Surfing</string>
+    <string name="surfing_subtitle">Explore trends &amp; browse live</string>
+    <string name="surfing_hero_badge">Live Wave Feed</string>
+    <string name="surfing_hero_title">Catch What Is Moving</string>
+    <string name="surfing_hero_caption">Browse trusted tech, PR, and social channels directly inside the app and turn standout stories into posts.</string>
+    <string name="surfing_url_placeholder">Enter https:// URL or search topic</string>
+    <string name="surfing_go_action">Surf</string>
+    <string name="surfing_saved_only">Saved</string>
+    <string name="surfing_all_items">All</string>
+    <string name="surfing_action_browse">Browse Live</string>
+    <string name="surfing_action_draft">Draft Post</string>
+    <string name="surfing_action_bookmark">Save wave</string>
+    <string name="surfing_action_unbookmark">Remove saved wave</string>
+    <string name="surfing_empty_saved">No saved waves yet. Tap the bookmark icon on any story or add a custom URL above.</string>
+    <string name="surfing_empty_search">No stories match your search. Tap Surf to open it in the browser.</string>
+    <string name="surfing_browser_title">Surfing Browser</string>
+    <string name="surfing_browser_back">Go back</string>
+    <string name="surfing_browser_reload">Reload page</string>
+    <string name="surfing_browser_external">Open externally</string>
+    <string name="surfing_browser_close">Close browser</string>
+    <string name="surfing_browser_invalid_url">Please enter a valid https:// web address.</string>
+    <string name="surfing_quick_spots">Quick Surf Spots</string>
+    <string name="surfing_add_custom_spot">Save Spot</string>
+    <string name="surfing_custom_spot_added">Custom surf spot saved locally.</string>
+
+    <!-- Posts Screen -->
+    <string name="posts_title">Posts</string>
+    <string name="posts_subtitle">Queue &amp; campaign drafts</string>
+    <string name="posts_new_post">New Post</string>
+    <string name="posts_edit_post">Edit Post</string>
+    <string name="posts_field_title">Headline</string>
+    <string name="posts_field_body">Post copy</string>
+    <string name="posts_field_platform">Platform</string>
+    <string name="posts_field_status">Status</string>
+    <string name="posts_field_schedule">Schedule note</string>
+    <string name="posts_save">Save Post</string>
+    <string name="posts_cancel">Cancel</string>
+    <string name="posts_publish_now">Publish</string>
+    <string name="posts_delete">Delete</string>
+    <string name="posts_duplicate">Duplicate</string>
+    <string name="posts_empty_filter">No posts in this view. Tap New Post to compose one.</string>
+    <string name="posts_saved_message">Post saved to local queue.</string>
+    <string name="posts_deleted_message">Post removed from queue.</string>
+    <string name="posts_published_message">Post marked as published locally.</string>
+
+    <!-- Bots & Settings Screen -->
+    <string name="bots_title">Bots</string>
+    <string name="bots_subtitle">Automation rules &amp; theme</string>
+    <string name="bots_rules_header">Automation Rules</string>
+    <string name="bots_add_rule">Add Rule</string>
+    <string name="bots_rule_name">Rule name</string>
+    <string name="bots_rule_trigger">Trigger condition</string>
+    <string name="bots_rule_platform">Channel</string>
+    <string name="bots_save_rule">Save Rule</string>
+    <string name="bots_settings_header">Preferences</string>
+    <string name="bots_theme_label">Appearance</string>
+    <string name="bots_theme_system">System</string>
+    <string name="bots_theme_light">Light</string>
+    <string name="bots_theme_dark">Dark</string>
+    <string name="bots_reset_data">Reset Workspace Data</string>
+    <string name="bots_reset_confirm">Sample posts, rules, and surf spots restored.</string>
+    <string name="bots_master_switch">Master Bot Engine</string>
+    <string name="bots_master_caption">Pause or resume local automation cycle logging across all rules.</string>
+    <string name="bots_delete_rule">Delete rule</string>
+    <string name="bots_empty_rules">No automation rules yet. Add one to start organizing workflows.</string>
+</resources>
