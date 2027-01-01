@@ -202,13 +202,7 @@ fun PRSocialApp(viewModel: MainViewModel) {
                         )
                     }
                     composable<SurfingRoute> {
-                        SurfingScreen(
-                            uiState = uiState,
-                            strings = strings,
-                            onStartWatch = viewModel::startSurfWatcher,
-                            onStopWatch = viewModel::stopSurfWatcher,
-                            onResetVideos = viewModel::resetSurfVideos
-                        )
+                        SurfingScreen(strings = strings)
                     }
                     composable<LogsRoute> {
                         LogsScreen(
